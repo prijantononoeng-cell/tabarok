@@ -1,0 +1,6 @@
+{
+  "name": "Jamaah Tabarok",
+  "description": "Aplikasi Manajemen Donasi Jamaah dan Tabungan Wisata Religi yang Modern dan Elegan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
